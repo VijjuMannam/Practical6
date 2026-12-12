@@ -1,0 +1,40 @@
+body {
+  margin: 30px;
+  font-family: Arial, sans-serif;
+  background-color: #f5f7fa;
+  color: #222;
+}
+
+.container {
+  max-width: 800px;
+  margin: auto;
+  padding: 24px;
+  background-color: white;
+  border-radius: 8px;
+}
+
+h1 {
+  color: #23466b;
+}
+
+button {
+  padding: 10px 16px;
+  border: 0;
+  border-radius: 5px;
+  background-color: #287a46;
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #1e6037;
+}
+
+.restaurant-card {
+  margin-top: 16px;
+  padding: 14px;
+  border: 1px solid #d5dce5;
+  border-radius: 6px;
+  background-color: #f9fbfd;
+}
